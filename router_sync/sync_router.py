@@ -8,5 +8,5 @@ sync_router = APIRouter()
 def read_sync():
     time.sleep(2)
 
-    return {"message": "Synchrounouns blocking endpoint",
+    return {"message": "Synchronous blocking endpoint",
             }
